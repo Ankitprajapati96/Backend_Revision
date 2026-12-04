@@ -1,0 +1,17 @@
+{
+  "name": "backend_revision",
+  "version": "1.0.0",
+  "description": "A backend revision ",
+  "keywords": [
+    "javascript",
+    "backend",
+    "express"
+  ],
+  "license": "ISC",
+  "author": "Ankit Prajapati",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
